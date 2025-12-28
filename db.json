@@ -1,0 +1,12 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Clean Code",
+      "author": "Robert Martin",
+      "category": "Programming",
+      "price": 450,
+      "status": "Available"
+    }
+  ]
+}
